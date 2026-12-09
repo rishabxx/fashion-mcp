@@ -1,0 +1,11 @@
+{
+  "name": "fashion-mcp",
+  "version": "0.2.0",
+  "description": "Personal AI stylist: search Myntra & Ajio, compare products, and fill your cart from your own logged-in Chrome. Never checks out.",
+  "author": { "name": "rishabxx", "url": "https://github.com/rishabxx" },
+  "homepage": "https://github.com/rishabxx/fashion-mcp",
+  "repository": "https://github.com/rishabxx/fashion-mcp",
+  "license": "MIT",
+  "keywords": ["fashion", "shopping", "myntra", "ajio", "stylist", "mcp"],
+  "mcpServers": "./.mcp.json"
+}

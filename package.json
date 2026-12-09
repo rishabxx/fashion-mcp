@@ -1,0 +1,21 @@
+{
+  "name": "fashion-mcp",
+  "version": "0.2.0",
+  "description": "MCP server: an AI personal stylist that drives your logged-in Chrome to search Myntra/Ajio and fill your cart (never checks out).",
+  "type": "module",
+  "main": "server.js",
+  "bin": { "fashion-mcp": "server.js" },
+  "files": ["server.js", "launch-chrome.sh", "README.md", "LICENSE"],
+  "scripts": { "start": "node server.js", "chrome": "bash ./launch-chrome.sh" },
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "model-context-protocol", "claude", "fashion", "myntra", "ajio", "shopping", "stylist"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/rishabxx/fashion-mcp.git" },
+  "homepage": "https://github.com/rishabxx/fashion-mcp#readme",
+  "bugs": { "url": "https://github.com/rishabxx/fashion-mcp/issues" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "playwright-core": "^1.48.0",
+    "zod": "^3.23.0"
+  }
+}

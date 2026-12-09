@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fashion": {
+      "command": "npx",
+      "args": ["-y", "github:rishabxx/fashion-mcp"]
+    }
+  }
+}

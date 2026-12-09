@@ -1,0 +1,13 @@
+{
+  "name": "fashion-mcp-marketplace",
+  "owner": { "name": "rishabxx", "url": "https://github.com/rishabxx" },
+  "plugins": [
+    {
+      "name": "fashion-mcp",
+      "source": "./",
+      "description": "Personal AI stylist: search Myntra & Ajio and fill your cart from your own logged-in Chrome. Never checks out.",
+      "category": "shopping",
+      "homepage": "https://github.com/rishabxx/fashion-mcp"
+    }
+  ]
+}
